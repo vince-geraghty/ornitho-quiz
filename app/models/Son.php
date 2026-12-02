@@ -4,11 +4,9 @@ require_once __DIR__ . '/../../core/Database.php';
 
 class Son {
     private $db;
-    public static $audioBaseUrl;
 
     public function __construct() {
         $this->db = Database::getInstance()->getConnection();
-        self::$audioBaseUrl = getenv('R2_PUBLIC_URL');
     }
 
     public function getByOiseauId($oiseau_id){

@@ -9,7 +9,7 @@ function getAudioUrl(string $cheminFichier): string{
     if (str_starts_with($cheminFichier, 'http')) {
         return $cheminFichier;
     }
-    return rtrim(Son::$audioBaseUrl, '/') . '/' . ltrim($cheminFichier, '/');
+    return rtrim(getenv('R2_PUBLIC_URL'), '/') . '/' . ltrim($cheminFichier, '/');
 }
 
 function iucnCouleur(string $statut): string {
