@@ -348,42 +348,6 @@ a   { text-decoration: none; color: inherit; }
 .btn-secondary:hover { border-color: var(--sage); color: var(--white); }
 
 
-
-/* STATS STRIP
------------------------------------------------- */
-.stats-strip {
-    background: var(--moss);
-    border-top:    1px solid rgba(61,107,82,0.35);
-    border-bottom: 1px solid rgba(61,107,82,0.35);
-    padding: 2rem 1.25rem;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-}
-
-.stat-item {
-    display:        flex;
-    flex-direction: column;
-    align-items:    center;
-    padding:        0.5rem;
-}
-.stat-item + .stat-item { border-left: 1px solid rgba(61,107,82,0.35); }
-
-.stat-num {
-    font-family:   var(--font-display);
-    font-size:     1.8rem;
-    font-weight:   700;
-    color:         var(--dawn);
-    line-height:   1;
-    margin-bottom: 0.3rem;
-}
-.stat-label {
-    font-size:      1rem;
-    letter-spacing: 0.05em;
-    color:          var(--sage);
-    text-align:     center;
-    line-height:    1.4;
-}
-
 /* IMAGE INTERMÉDIAIRE
 ------------------------------------------------ */
 .nature-section { 
@@ -836,8 +800,6 @@ footer .logo{
     .nav { padding: 1.25rem 3rem; }
 
     .hero { padding: 0 3rem 5rem; }
-
-    .stats-strip { padding: 2.5rem 3rem; }
 
     .section { padding: 4rem 3rem 5rem; }
 

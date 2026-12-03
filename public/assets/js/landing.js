@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Intersection Observer : fade-up au scroll
     // (pour les éléments hors hero)
     // ----------------------------------------
-    const scrollFadeEls = document.querySelectorAll('.feature-card, .stat-item, .birdnet-card');
+    const scrollFadeEls = document.querySelectorAll('.feature-card, .birdnet-card');
     if ('IntersectionObserver' in window && scrollFadeEls.length) {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {

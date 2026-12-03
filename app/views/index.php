@@ -46,8 +46,8 @@ require_once __DIR__ . '/layout/nav.php';
     </h1>
 
     <p class="hero-sub fade-up delay-2">
-        Entraîne ton oreille aux chants et cris de 360 espèces.
-        Quiz progressif, de débutant à expert.
+       Entraîne ton oreille aux chants et cris des oiseaux de France.
+        Quiz sonores, fiches espèces, identification d'un enregistrement.
     </p>
 
     <div class="hero-actions fade-up delay-3">
@@ -70,23 +70,6 @@ require_once __DIR__ . '/layout/nav.php';
 
 </section>
  
-<!-- ================================================
-        STATS
-================================================ -->
-<div class="stats-strip">
-    <div class="stat-item">
-        <div class="stat-num"><?= number_format($stats['nb_especes'] ?? 360, 0, ',', ' ') ?></div>
-        <div class="stat-label">espèces</div>
-    </div>
-    <div class="stat-item">
-        <div class="stat-num"><?= number_format($stats['nb_sons'] ?? 1934, 0, ',', ' ') ?></div>
-        <div class="stat-label">sons</div>
-    </div>
-    <div class="stat-item">
-        <div class="stat-num">4</div>
-        <div class="stat-label">types de jeux</div>
-    </div>
-</div>
 
 <!-- ================================================
         IMAGE INTERMÉDIAIRE + CITATION
