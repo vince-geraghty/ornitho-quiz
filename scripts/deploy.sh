@@ -39,6 +39,7 @@ else
 fi
 
 rsync -rltzvi "${MODE[@]}" "${DELETE[@]}" \
+  --checksum \
   --chmod=D755,F644 \
   --exclude='/.env' \
   --exclude='/.git/' \
@@ -55,4 +56,5 @@ rsync -rltzvi "${MODE[@]}" "${DELETE[@]}" \
   --exclude='/storage/' \
   --exclude='/public/birdnet-model/' \
   --exclude='/.dockerignore' \
+  --exclude='/vendor/' \
   "$SRC" "$DEST"
