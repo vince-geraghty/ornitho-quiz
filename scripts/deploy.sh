@@ -38,7 +38,7 @@ else
   echo "[essai] branche courante : $BRANCHE"
 fi
 
-rsync -rltzvi "${MODE[@]}" "${DELETE[@]}" \
+rsync -rlzvi "${MODE[@]}" "${DELETE[@]}" \
   --checksum \
   --chmod=D755,F644 \
   --exclude='/.env' \
