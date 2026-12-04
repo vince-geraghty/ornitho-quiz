@@ -1,4 +1,6 @@
 <?php
+$pageDescription = "Connectez-vous à votre compte OrnithoQuiz pour accéder à vos quiz, suivre vos progrès et gérer votre profil utilisateur.";
+$pageTitle = "Connexion - OrnithoQuiz";
 $pageCss = "login";
 require_once __DIR__ . '/../layout/header.php';
 require_once __DIR__ . '/../layout/nav.php';

@@ -1,4 +1,6 @@
 <?php
+$pageDescription = "Liste des espèces d'oiseaux disponibles sur OrnithoQuiz. Recherchez par nom commun, nom latin, lettre ou région pour explorer les différentes espèces et leurs caractéristiques.";
+$pageTitle = "Liste des espèces - OrnithoQuiz";
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main>

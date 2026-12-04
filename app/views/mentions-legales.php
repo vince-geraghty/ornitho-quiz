@@ -1,4 +1,6 @@
 <?php
+$pageDescription = "Mentions légales du site OrnithoQuiz.";
+$pageTitle = "Mentions légales - OrnithoQuiz";
 require_once __DIR__ . '/layout/header.php';
 require_once __DIR__ . '/../views/layout/nav.php';
 ?>

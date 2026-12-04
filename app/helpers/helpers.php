@@ -23,3 +23,15 @@ function iucnCouleur(string $statut): string {
         default     => '#aaaaaa',
     };
 }
+
+
+function metaPage(?string $titre = null, ?string $description = null): array{
+    $chemin = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+    $base   = rtrim(getenv('APP_URL') ?: 'https://ornitho-quiz.fr', '/');
+
+    return [
+        'titre'       => $titre       ?? 'OrnithoQuiz',
+        'description' => $description ?? 'Quiz ludiques sur les oiseaux…',
+        'url'         => $base . $chemin,
+    ];
+}

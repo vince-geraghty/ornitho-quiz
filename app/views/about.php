@@ -1,4 +1,6 @@
 <?php
+$pageDescription = "À propos d'OrnithoQuiz.";
+$pageTitle = "À propos - OrnithoQuiz";
 require_once __DIR__ . '/layout/header.php';
 require_once __DIR__ . '/../views/layout/nav.php';
 ?>

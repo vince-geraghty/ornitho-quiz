@@ -1,4 +1,6 @@
 <?php
+$pageDescription = "Trouver l'intrus parmi les sons d'oiseaux proposés.";
+$pageTitle = "Quizs - Trouver l'intrus - OrnithoQuiz";
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main  class="img-fond">

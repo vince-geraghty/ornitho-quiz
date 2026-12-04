@@ -1,4 +1,6 @@
 <?php
+$pageDescription = "Résultats du quiz OrnithoQuiz. Découvrez votre score, votre pourcentage de bonnes réponses et une appréciation personnalisée pour vos performances.";
+$pageTitle = "Résultats du quiz - OrnithoQuiz";
 require_once __DIR__ . '/../layout/header.php';
 
 $pourcentage = $nbQuestions > 0 ? round(($score / $nbQuestions) * 100) : 0;

@@ -1,4 +1,6 @@
 <?php
+$pageDescription =   htmlspecialchars($oiseau['nom_commun']) . " : écoutez ses chants et ses cris, et retrouvez sa description et son statut de conservation IUCN.";
+$pageTitle = htmlspecialchars($oiseau['nom_commun']) . " : chants et cris - OrnithoQuiz";
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main class="fiche-page">
@@ -11,7 +13,7 @@ require_once __DIR__ . '/../layout/header.php';
             <!-- EN-TÊTE -->
             <div class="fiche-header">
                 <div>
-                    <h2 class="fiche-nom"><?= htmlspecialchars($oiseau['nom_commun']) ?></h2>
+                    <h1 class="fiche-nom"><?= htmlspecialchars($oiseau['nom_commun']) ?></h1>
                     <p class="fiche-latin"><?= htmlspecialchars($oiseau['nom_latin'] ?? '') ?></p>
                     <!-- RETOUR -->
                     <?php if(isset($_GET['from']) && $_GET['from'] === 'quiz'): ?>

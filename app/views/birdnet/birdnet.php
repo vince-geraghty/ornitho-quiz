@@ -1,5 +1,6 @@
 <?php
-$pageTitle = "Identifier un oiseau — OrnithoQuizz";
+$pageDescription = "Identifier un oiseau par son chant grâce à l'intelligence artificielle BirdNET. Enregistrez ou importez un son d'oiseau pour découvrir l'espèce correspondante.";
+$pageTitle = "Identifier un oiseau - OrnithoQuiz";
 $pageCss = "birdnet";
 require_once __DIR__ . '/../layout/header.php';
 ?>

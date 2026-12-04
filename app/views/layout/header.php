@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OrnithoQuiz</title>
+    <?php $meta = metaPage($pageTitle ?? null, $pageDescription ?? null); ?>
+<title><?= htmlspecialchars($meta['titre']) ?></title>
 
-    <meta name="description" content="Quiz ludiques sur les oiseaux pour tester vos connaissances en ornithologie. Découvrez des sons d'oiseaux, des images et des faits fascinants sur nos amis à plumes !">
+    <meta name="description" content="<?= htmlspecialchars($meta['description']) ?>">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#1c612d">
 
-    <meta property="og:title" content="OrnithoQuiz">
-    <meta property="og:description" content="Quiz ludiques sur les oiseaux pour tester vos connaissances en ornithologie. Découvrez des sons d'oiseaux, des images et des faits fascinants sur nos amis à plumes !">
+    <meta property="og:title" content="<?= htmlspecialchars($meta['titre']) ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($meta['description']) ?>">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ornitho-quiz.fr">
+    <meta property="og:url" content="<?= htmlspecialchars($meta['url']) ?>">
     <meta property="og:image" content="https://ornitho-quiz.fr/assets/img/og-image.png">
     <meta property="og:image:width" content="1024">
     <meta property="og:image:height" content="1024">
