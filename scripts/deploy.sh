@@ -38,6 +38,14 @@ else
   echo "[essai] branche courante : $BRANCHE"
 fi
 
+# Pas de -t : git redate chaque fichier qu'il écrit (clone, pull, switch), donc
+# les dates source ne reflètent pas les modifications réelles et diffèrent d'un
+# poste à l'autre. La production porte la date du déploiement ; la date de
+# modification réelle se lit avec `git log -1 --format=%ci -- <fichier>`.
+#
+# --checksum est donc OBLIGATOIRE : sans -t, la vérification rapide de rsync
+# (taille + date) ne correspond jamais et re-transférerait tout à chaque fois.
+
 rsync -rlzvi "${MODE[@]}" "${DELETE[@]}" \
   --checksum \
   --chmod=D755,F644 \
