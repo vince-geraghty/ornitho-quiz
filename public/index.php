@@ -1,6 +1,31 @@
 <?php
 require_once __DIR__ . '/../vendor/autoload.php';
+require_once __DIR__ . '/../app/helpers/helpers.php';
+require_once __DIR__ . '/../core/Exceptions.php';
 
+set_exception_handler(function (Throwable $e): void {
+    // Log avant les branches : aucune branche ne peut l'oublier.
+    // Le détail reste ici — un message de PDOException contient le DSN.
+    error_log(get_class($e) . ': ' . $e->getMessage() . ' — ' . $e->getFile() . ':' . $e->getLine()); 
+    // choix du statut selon le type
+    if( $e instanceof NotFoundException){
+        http_response_code(404);
+        $titreErreur ='Page non trouvée';
+        $messageErreur = 'La page à laquelle vous essayez d\'accéder n\'existe pas';
+    }elseif( $e instanceof ServiceIndisponibleException){
+        http_response_code(503);
+        $titreErreur ='Service temporairement indisponible';
+        $messageErreur = 'Le service est momentanément interrompu, veuillez réessayer ultérieurement';
+    }else{
+        http_response_code(500);
+        $titreErreur ='Une erreur est survenue';
+        $messageErreur = 'Une erreur est survenue de notre côté. Nous faisons le nécessaire pour rétablir le service.';
+    }
+    // affichage de la vue
+    require_once __DIR__ . '/../app/views/erreur.php';
+});
+// Test http 500
+// throw new RuntimeException('test du gestionnaire avant session_start');
 // ============================================================
 // CONFIGURATION DE LA SESSION
 // Doit être appelé avant tout output et avant d'utiliser $_SESSION
@@ -18,7 +43,6 @@ session_start([
 require_once __DIR__ . '/../core/Database.php';
 require_once __DIR__ . '/../core/Router.php';
 require_once __DIR__ . '/../core/Auth.php';
-require_once __DIR__ . '/../app/helpers/helpers.php';
 require_once __DIR__ . '/../app/controllers/HomeController.php';
 require_once __DIR__ . '/../app/controllers/OiseauController.php';
 require_once __DIR__ . '/../app/controllers/SonController.php';

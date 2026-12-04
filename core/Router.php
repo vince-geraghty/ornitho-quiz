@@ -28,24 +28,19 @@ class Router {
                 $actionName     = $route['action'];
 
                 if (!class_exists($controllerName)) {
-                    http_response_code(500);
-                    echo "Controller introuvable : $controllerName";
-                    return;
+                    throw new LogicException('Controleur introuvable : ' . $controllerName);
                 }
 
                 $controller = new $controllerName();
 
                 if (!method_exists($controller, $actionName)) {
-                    http_response_code(500);
-                    echo "Méthode introuvable : $actionName";
-                    return;
+                    throw new LogicException('Méthode introuvable : ' . $actionName);
                 }
 
                 return $controller->$actionName(...$matches);
             }
         }
 
-        http_response_code(404);
-        echo "Page non trouvée : " . htmlspecialchars($url);
+        throw new NotFoundException('Route inconnue : ' . $url);
     }
 }

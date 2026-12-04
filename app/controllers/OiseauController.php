@@ -23,9 +23,7 @@ class OiseauController {
         $oiseauModel = new Oiseau();
         $oiseau = $oiseauModel->getById($id);
         if (!$oiseau) {
-            http_response_code(404);
-            echo "Oiseau non trouvé";
-            return;
+            throw new NotFoundException("Oiseau {$id} absent de la base");
         }
         $sonModel = new Son();
         $sons = $sonModel->getByOiseauId($id);
