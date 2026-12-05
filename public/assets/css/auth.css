@@ -7,16 +7,6 @@ main{
 /* Messages 
 ------------------------------------------------ */
 
-:root{
-    --bs-success : #63af83;/*variable bootstrap*/
-    --bs-success-rgb :46, 125 , 79;
-    --success-bg : #e9fcef;
-    --bs-danger :  #C62828;/*variable bootstrap*/
-    --danger-bg :#fdd6d6;
-    --input-form :#cf7979;
-    --bs-danger-rgb : 198 , 40, 40 ;
-}
-
 .success-message , .success-message-php{
     color: var(--bs-success) !important;
     background-color: var(--success-bg) !important;
@@ -45,7 +35,7 @@ main{
     margin: auto;
     margin-top: 14rem;
     border-radius: 8px;
-    padding-bottom: 6rem;
+    padding-bottom: 1rem;
     padding-top: 1rem;
     margin-bottom: 14rem;
     border: 1px solid var(--cream);

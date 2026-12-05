@@ -1,0 +1,38 @@
+/* ================================================
+    Charte — source unique des variables du site.
+    À charger APRÈS bootstrap.min.css : Bootstrap
+    déclare --bs-success et --bs-danger sur :root
+    avec la même spécificité, c'est l'ordre qui tranche.
+   ================================================ */
+
+
+:root {
+    /* Palette du site */
+    --forest:  #0d1f1a;
+    --moss:    #1a3329;
+    --fern:    #2a4a3a;
+    --leaf:    #3d6b52;
+    --leaf-opacity:  rgba(61, 107, 82, 0.8);
+    --sage:    #6b9e7e;
+    --mist:    #a8c5b0;
+    --dawn:    #e8c97a;
+    --gold:    #d4a847;
+    --cream:   #f5edd8;
+    --white:   #faf7f0;
+
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body:    'DM Sans', system-ui, sans-serif;
+
+    --radius-card: 16px;
+    --radius-pill: 100px;
+    --transition:  0.2s ease;
+    
+    /* Surcharges Bootstrap et couleurs de messages */
+    --bs-success : #63af83;/*variable bootstrap*/
+    --bs-success-rgb :46, 125 , 79;
+    --success-bg : #e9fcef;
+    --bs-danger :  #C62828;/*variable bootstrap*/
+    --danger-bg :#fdd6d6;
+    --input-form :#cf7979;
+    --bs-danger-rgb : 198 , 40, 40 ;
+}

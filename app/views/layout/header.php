@@ -1,3 +1,12 @@
+<?php
+$feuillesParPage = [
+    'login'    => ['auth'],
+    'register' => ['auth'],
+    'erreur'   => ['auth'],
+    'birdnet'  => ['birdnet'],
+];
+?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -28,15 +37,13 @@
 
     <link rel="stylesheet" href="/assets/css/fonts.css">
     <link href="/assets/css/vendor/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/charte.css">
     <link rel="stylesheet" href="/assets/css/landing.css">
     <link rel="stylesheet" href="/assets/css/fiche.css">
     <link rel="stylesheet" href="/assets/css/quiz.css">
-    <?php if (isset($pageCss) && $pageCss === 'birdnet'): ?>
-        <link rel="stylesheet" href="/assets/css/birdnet.css">
-    <?php endif; ?>
-    <?php if (isset($pageCss) && ($pageCss === 'login' || $pageCss === 'register')): ?>
-        <link rel="stylesheet" href="/assets/css/auth.css">
-    <?php endif; ?>
+    <?php foreach ($feuillesParPage[$pageCss ?? ''] ?? [] as $feuille): ?>
+        <link rel="stylesheet" href="/assets/css/<?= htmlspecialchars($feuille) ?>.css">
+    <?php endforeach; ?>
     <script>window.AUDIO_BASE_URL = "<?= getenv('R2_PUBLIC_URL') ?: '' ?>";</script>
     <script defer src="/assets/js/audio.js"></script>
     <?php if (isset($pageCss) && $pageCss === 'birdnet'): ?>
