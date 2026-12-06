@@ -5,6 +5,8 @@ $feuillesParPage = [
     'erreur'   => ['auth'],
     'birdnet'  => ['birdnet'],
     'quiz' => ['quiz'],
+    'fiche' => ['fiche'],
+    'liste' => ['fiche'],
 ];
 ?>
 
@@ -41,7 +43,6 @@ $feuillesParPage = [
     <link rel="stylesheet" href="/assets/css/charte.css">
     <link rel="stylesheet" href="/assets/css/base.css">
     <link rel="stylesheet" href="/assets/css/composants.css">
-    <link rel="stylesheet" href="/assets/css/fiche.css">
     <link rel="stylesheet" href="/assets/css/landing.css">
     <?php foreach ($feuillesParPage[$pageCss ?? ''] ?? [] as $feuille): ?>
         <link rel="stylesheet" href="/assets/css/<?= htmlspecialchars($feuille) ?>.css">

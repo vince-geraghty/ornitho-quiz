@@ -1,6 +1,7 @@
 <?php
 $pageDescription =   htmlspecialchars($oiseau['nom_commun']) . " : écoutez ses chants et ses cris, et retrouvez sa description et son statut de conservation IUCN.";
 $pageTitle = htmlspecialchars($oiseau['nom_commun']) . " : chants et cris - OrnithoQuiz";
+$pageCss = 'fiche';
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main class="fiche-page">
