@@ -1,3 +1,5 @@
+/* Player */
+
 .player {
     display:     flex;
     align-items: center;
@@ -67,4 +69,31 @@
     min-width:   2.5rem;
     text-align:  right;
     font-variant-numeric: tabular-nums;
+}
+
+/* RETOUR
+------------------------------------------------ */
+.fiche-back {
+    display:     inline-flex;
+    align-items: center;
+    gap:         0.4rem;
+    border: 1px solid var(--mist);
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-size:   1rem;
+    color:       var(--sage);
+    letter-spacing: 0.04em;
+    /* margin-bottom: 2rem; */
+    margin-left: 2rem;
+    transition:  color var(--transition), background-color var(--transition);
+    font-family: inherit;
+    background-color: transparent;
+    cursor: pointer;
+}
+.fiche-back:hover { 
+    color: var(--leaf); 
+    background-color: var(--mist);
+}
+.fiche-back::before {
+    font-size: 0.9rem;
 }
