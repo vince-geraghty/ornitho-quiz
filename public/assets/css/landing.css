@@ -368,7 +368,6 @@ a   { text-decoration: none; color: inherit; }
 
 /* SECTION FEATURES
 ------------------------------------------------ */
-.section { padding: 2.5rem 1.25rem 3.5rem; }
 
 .section-fonctionnalites{
     background-image: url('/assets/img/ssBois/ssBois3.png');
@@ -772,8 +771,6 @@ footer .logo{
     .nav { padding: 1.25rem 3rem; }
 
     .hero { padding: 0 3rem 5rem; }
-
-    .section { padding: 4rem 3rem 5rem; }
 
     .feature-grid { 
         grid-template-columns: repeat(3, 1fr); 
