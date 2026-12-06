@@ -1,7 +1,3 @@
-*{
-    box-sizing: border-box;
-}
-
 .img-fond{
     background-image: url('/assets/img/ssBois/sous-bois4.webp');
     background-size: cover;
