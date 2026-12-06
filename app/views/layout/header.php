@@ -39,6 +39,7 @@ $feuillesParPage = [
     <link rel="stylesheet" href="/assets/css/fonts.css">
     <link href="/assets/css/vendor/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/charte.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
     <link rel="stylesheet" href="/assets/css/composants.css">
     <link rel="stylesheet" href="/assets/css/fiche.css">
     <link rel="stylesheet" href="/assets/css/landing.css">

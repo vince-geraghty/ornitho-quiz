@@ -1,0 +1,40 @@
+/* ================================================
+    Base — styles par défaut du document.
+
+    Portée : socle inconditionnel, chargé sur toutes
+    les pages.
+
+    Règle de tri : uniquement la racine, body et les
+    sélecteurs d'éléments nus. Pas de classe ici —
+    une classe relève de composants.css ou d'une
+    feuille de page.
+
+    Chargée après charte.css, du générique vers le
+    spécifique. Convention de ce projet, pas une
+    contrainte technique : var() se résout au calcul
+    de la valeur, l'ordre des feuilles ne l'affecte pas.
+   ================================================ */
+
+
+
+
+
+/* Scrollbar , ascenseur webkit conservé comme fallback pour les anciens navigateurs. Repli pour Chromium < 121*/
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a2318;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c9a84c;
+    border-radius: 4px;
+}
+
+* {
+    scrollbar-color: #c9a84c #1a2318;
+    scrollbar-width: thin;
+}
+
