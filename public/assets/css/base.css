@@ -38,3 +38,15 @@
     scrollbar-width: thin;
 }
 
+
+/* Comportement hérité, sous revue : cette règle a été écrite pour le
+   <section> nu de la fiche espèce et s'applique de fait aux douze vues
+   qui utilisent <section>. .birdnet-info, .martin-section et
+   .birdnet-section sont en flex de ce fait, sans décision explicite.
+   Restriction en .fiche-page section à arbitrer. */
+@media (min-width: 1024px) {
+    section {
+        display: flex;
+        gap: 2rem;
+    }
+}

@@ -483,10 +483,6 @@
 @media (min-width: 1024px) {
     .lightbox-nav.prev { left: 2rem; }
     .lightbox-nav.next { right: 2rem; }
-    section{
-        display: flex;
-        gap: 2rem;
-    }
 
     .en-tete{
         width: 50%;
