@@ -1,6 +1,7 @@
 <?php
 $pageDescription = "Ce son est-il émis par l'oiseau affiché ?";
 $pageTitle = "Quizs - Vrai ou Faux - OrnithoQuiz";
+$pageCss = 'quiz';
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main class="img-fond">

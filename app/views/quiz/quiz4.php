@@ -1,6 +1,7 @@
 <?php
 $pageDescription = "Trouver le nom de l'oiseau à partir de son son. QCM.";
 $pageTitle = "Quizs - Trouver le nom de l'oiseau, QCM - OrnithoQuiz";
+$pageCss = 'quiz';
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main class="img-fond">

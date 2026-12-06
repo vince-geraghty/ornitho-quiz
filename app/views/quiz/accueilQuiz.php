@@ -1,6 +1,7 @@
 <?php
 $pageDescription = "Trouvez le quiz qui vous convient pour tester vos connaissances sur les oiseaux et leurs chants. Choisissez parmi différents types de jeux.";
 $pageTitle = "Quiz - OrnithoQuiz";
+$pageCss = 'quiz';
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main class="img-fond accueil-quiz">

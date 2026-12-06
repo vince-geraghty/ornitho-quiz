@@ -1,6 +1,7 @@
 <?php
 $pageDescription = "Ce son est-il un chant ou un cri ?";
 $pageTitle = "Quizs - Chant ou Cri ? - OrnithoQuiz";
+$pageCss = 'quiz';
 require_once __DIR__ . '/../layout/header.php';
 ?>
 <main class="img-fond">
