@@ -18,9 +18,9 @@ require_once __DIR__ . '/../layout/header.php';
                     <p class="fiche-latin"><?= htmlspecialchars($oiseau['nom_latin'] ?? '') ?></p>
                     <!-- RETOUR -->
                     <?php if(isset($_GET['from']) && $_GET['from'] === 'quiz'): ?>
-                        <button type="button" class="fiche-back button-back" data-back>← Retour au Quiz</button>
+                        <button type="button" class="fiche-back" data-back>← Retour au Quiz</button>
                     <?php elseif(isset($_GET['from']) && $_GET['from'] === 'birdnet'): ?>
-                        <button type="button" class="fiche-back button-back" data-close>← Retour à l'identification</button>
+                        <button type="button" class="fiche-back" data-close>← Retour à l'identification</button>
                     <?php else: ?>
                         <a href="/oiseaux" class="fiche-back"> ← Retour à la liste</a>
                     <?php endif; ?>
@@ -241,10 +241,7 @@ require_once __DIR__ . '/../layout/header.php';
     </section>
 </main>
 
-<script>
 
-</script>
-<script src="/assets/js/audio.js"></script>
 <?php
 require_once __DIR__ . '/../layout/footer.php';
 ?>
