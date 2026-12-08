@@ -613,12 +613,29 @@ a   { text-decoration: none; color: inherit; }
 
 /* FOOTER
 ------------------------------------------------ */
-.footer {
+
+footer img{
+    width: 1.8rem;
+    height: 1.8rem;
+    vertical-align: middle;
+}
+
+footer .logo{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer-infos a:hover, .politique-confidentialite a:hover{
+    color: var(--gold);
+}
+
+.footer{
     padding:     2.5rem 1.25rem 3rem;
     border-top:  1px solid rgba(61,107,82,0.25);
 }
 
-.footer-logo {
+.footer-logo{
     display:       block;
     font-family:   var(--font-display);
     font-size:     1.3rem;
@@ -626,14 +643,17 @@ a   { text-decoration: none; color: inherit; }
     margin-bottom: 0.5rem;
     text-align: center;
 }
-.footer-logo span { font-style: italic; }
 
-.footer-tagline {
+.footer-logo span{ 
+    font-style: italic; 
+}
+
+.footer-tagline{
     text-align: center;
     margin-bottom: 1.5rem;
 }
 
-.footer-links {
+.footer-links{
     display:       flex;
     flex-wrap:     wrap;
     gap:           1.25rem;
@@ -642,12 +662,35 @@ a   { text-decoration: none; color: inherit; }
     align-items: flex-end;
     width: 100%;
 }
-.footer-links a {
+
+.footer-links a{
     font-size:  1rem;
     color:      var(--mist);
     transition: color var(--transition);
 }
-.footer-links a:hover { color: var(--white); }
+
+.footer-links a:hover{
+    color: var(--white); 
+}
+
+@media (min-width:1024px){
+    /* Footer */
+
+    .footer{
+        padding: 2rem 2rem 2rem;
+    }
+
+    .footer-links{
+        flex-direction:row;
+        justify-content: flex-end;
+        width: 100%;
+    }
+
+    footer{
+        display: flex;
+        justify-content: space-between;
+    }
+}
 
 /* Ereurs connection >=5 manquées ========================================================================================================= */
 .error-landing{
@@ -680,26 +723,6 @@ a   { text-decoration: none; color: inherit; }
     70%  { opacity: 0.6; }   /* jusqu'à 70% du temps : toujours visible */
     100% { opacity: 0; }   /* à la fin : invisible */
 }
-
-/* FOOTER
------------------------------------------------- */
-
-footer img {
-    width: 1.8rem; 
-    height: 1.8rem;
-    vertical-align: middle;
-}
-
-footer .logo{
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-}
-
-.footer-infos a:hover, .politique-confidentialite a:hover{
-    color: var(--gold);
-}
-
 
 /* ANIMATIONS D'ENTRÉE
 ------------------------------------------------ */
@@ -817,23 +840,6 @@ footer .logo{
         padding: 3rem;
         max-width: 680px;
         margin: 0 auto;
-    }
-
-    /* Footer */
-
-    .footer{
-        padding: 2rem 2rem 2rem;
-    }
-
-    .footer-links{
-        flex-direction:row;
-        justify-content: flex-end;
-        width: 100%;
-    }
-
-    footer{
-        display: flex;
-        justify-content: space-between;
     }
 
     /* A propos, mentions légales et politique de confidentialité */
