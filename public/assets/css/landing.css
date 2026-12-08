@@ -603,13 +603,21 @@ a   { text-decoration: none; color: inherit; }
     letter-spacing: 0.03em;
     transition:     background var(--transition), border-color var(--transition);
 }
-.birdnet-btn:hover { background: rgba(212,168,71,0.08); border-color: var(--dawn); }c
+.birdnet-btn:hover { background: rgba(212,168,71,0.08); border-color: var(--dawn); }
 
+@media (min-width: 1024px){
+    /* Birdnet teaser */
 
+    .birdnet-section{
+        padding: 4rem 3rem;
+    }
 
-
-
-
+    .birdnet-card{
+        padding: 3rem;
+        max-width: 680px;
+        margin: 0 auto;
+    }
+}
 
 /* FOOTER
 ------------------------------------------------ */
@@ -828,18 +836,6 @@ footer .logo{
     .feature-grid{
         grid-template-columns: repeat(3, 1fr);
         padding-bottom: 3rem;
-    }
-
-    /* Birdnet teaser */
-
-    .birdnet-section{
-        padding: 4rem 3rem;
-    }
-
-    .birdnet-card{
-        padding: 3rem;
-        max-width: 680px;
-        margin: 0 auto;
     }
 
     /* A propos, mentions légales et politique de confidentialité */
