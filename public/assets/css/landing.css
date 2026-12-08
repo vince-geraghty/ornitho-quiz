@@ -130,7 +130,6 @@ a   { text-decoration: none; color: inherit; }
 }
 
 @media (min-width: 1024px){
-    /* Navigation */
 
     .burger-toggle,.burger-btn{
         display: none; /* Burger caché sur desktop */
@@ -343,6 +342,49 @@ a   { text-decoration: none; color: inherit; }
 }
 .btn-secondary:hover { border-color: var(--sage); color: var(--white); }
 
+@media (min-width: 640px) {
+
+    .hero-actions{
+        flex-direction: row;
+        bottom: -2.2rem;
+        justify-content: center;
+    }
+
+    .hero-title{
+        font-size: clamp(3.5rem, 6vw, 5.5rem);
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        position: relative;     
+    }
+
+    .hero-eyebrow{
+        justify-content: center;
+    }
+
+    .hero-sub{
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (min-width: 1024px){
+
+    .hero{
+        padding: 0 3rem 5rem;
+    }
+}
+
+@media (min-width: 1200px){
+
+    .hero-img{
+        background-image: url('/assets/img/ssBois/hiro.webp');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+}
+
 
 /* IMAGE INTERMÉDIAIRE
 ------------------------------------------------ */
@@ -533,16 +575,12 @@ a   { text-decoration: none; color: inherit; }
 
 @media (min-width:640px){
 
-    /* Section Features */
-
     .feature-grid{
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (min-width: 1024px){
-
-     /* Section Features */
 
     .feature-grid{
         grid-template-columns: repeat(3, 1fr);
@@ -551,8 +589,6 @@ a   { text-decoration: none; color: inherit; }
 }
 
 @media (min-width: 1200px){
-    
-     /* Section Features */
 
     .martin{
         background-image: url('/assets/img/ssBois/king-fisher.webp');
@@ -664,7 +700,6 @@ a   { text-decoration: none; color: inherit; }
 .birdnet-btn:hover { background: rgba(212,168,71,0.08); border-color: var(--dawn); }
 
 @media (min-width: 1024px){
-    /* Birdnet teaser */
 
     .birdnet-section{
         padding: 4rem 3rem;
@@ -740,7 +775,6 @@ footer .logo{
 }
 
 @media (min-width:1024px){
-    /* Footer */
 
     .footer{
         padding: 2rem 2rem 2rem;
@@ -807,7 +841,7 @@ footer .logo{
 
 
 
-/* DESKTOP — Media queries
+/* Media queries
 ------------------------------------------------ */
 @media (min-width: 300PX){
 
@@ -824,42 +858,7 @@ footer .logo{
     }
 }
 
-@media (min-width: 640px) {
-
-    /* Hero */
-
-    .hero-actions{
-        flex-direction: row;
-        bottom: -2.2rem;
-        justify-content: center;
-    }
-
-    .hero-title{
-        font-size: clamp(3.5rem, 6vw, 5.5rem);
-        display: flex;
-        justify-content: center;
-        gap: 2rem;
-        position: relative;     
-    }
-
-    .hero-eyebrow{
-        justify-content: center;
-    }
-
-    .hero-sub{
-        text-align: center;
-        margin-left: auto;
-        margin-right: auto;
-    }
-}
-
 @media (min-width: 1024px){
-
-    /* Hero */
-
-    .hero{
-        padding: 0 3rem 5rem;
-    }
 
     /* A propos, mentions légales et politique de confidentialité */
 
@@ -878,16 +877,5 @@ footer .logo{
         background-image: url('/assets/img/ssBois/desk-sous-bois3.png');
         background-size:cover;
         padding: 7rem;
-    }
-}
-
-@media (min-width: 1200px){
-
-    /* Hero */
-
-    .hero-img{
-        background-image: url('/assets/img/ssBois/hiro.webp');
-        background-size: cover;
-        background-repeat: no-repeat;
     }
 }
