@@ -5,27 +5,18 @@
         - politique-confidentialite.php
    ================================================ */
 
-
-
-
-@media (min-width: 300PX){
-
-    /* A propos, mentions légales et politique de confidentialité */
-
-    .about, .mentions-legales, .politique-confidentialite{
-        margin-top: 3rem;
-        padding: 2rem;
-    }
-
-    .politique-confidentialite table, .politique-confidentialite table tr, .politique-confidentialite table td , .politique-confidentialite table th{
-        border: 1px solid var(--cream);
-        padding: 0.5rem;
-    }
+.about, .mentions-legales, .politique-confidentialite{
+    margin-top: 3rem;
+    padding: 2rem;
 }
 
-@media (min-width: 1024px){
+.politique-confidentialite table, .politique-confidentialite table tr, .politique-confidentialite table td , .politique-confidentialite table th{
+    border: 1px solid var(--cream);
+    padding: 0.5rem;
+}
 
-    /* A propos, mentions légales et politique de confidentialité */
+
+@media (min-width: 1024px){
 
     .about, .mentions-legales, .politique-confidentialite{
         background-color: var(--fern);
