@@ -681,6 +681,8 @@ a   { text-decoration: none; color: inherit; }
     100% { opacity: 0; }   /* à la fin : invisible */
 }
 
+/* FOOTER
+------------------------------------------------ */
 
 footer img {
     width: 1.8rem; 
@@ -719,6 +721,9 @@ footer .logo{
 /* DESKTOP — Media queries
 ------------------------------------------------ */
 @media (min-width: 300PX){
+
+    /* A propos, mentions légales et politique de confidentialité */
+
     .about, .mentions-legales, .politique-confidentialite{
         margin-top: 3rem;
         padding: 2rem;
@@ -729,38 +734,49 @@ footer .logo{
         padding: 0.5rem;
     }
 }
+
 @media (min-width: 640px) {
-    .feature-grid { grid-template-columns: repeat(2, 1fr); }
-    .hero-actions { 
-        flex-direction: row; 
-        bottom: -2.2rem;
+
+    /* Section Features */
+
+    .feature-grid{
+        grid-template-columns: repeat(2, 1fr);
     }
-    .hero-title {
+
+    /* Hero */
+
+    .hero-actions{
+        flex-direction: row;
+        bottom: -2.2rem;
+        justify-content: center;
+    }
+
+    .hero-title{
         font-size: clamp(3.5rem, 6vw, 5.5rem);
         display: flex;
         justify-content: center;
         gap: 2rem;
-        position: relative;        
+        position: relative;     
     }
+
     .hero-eyebrow{
         justify-content: center;
     }
+
     .hero-sub{
         text-align: center;
         margin-left: auto;
         margin-right: auto;
     }
-
-    .hero-actions { flex-direction: row;  
-        justify-content: center;
-    }
-
 }
 
-@media (min-width: 1024px) {
-    /* Burger caché sur desktop */
-    .burger-toggle,
-    .burger-btn { display: none; }
+@media (min-width: 1024px){
+
+    /* Navigation */
+
+    .burger-toggle,.burger-btn{
+        display: none; /* Burger caché sur desktop */
+    }
 
     .nav-links{
         display: block;
@@ -768,27 +784,45 @@ footer .logo{
         width: 96%;
     }
 
-    .nav { padding: 1.25rem 3rem; }
+    .nav{
+         padding: 1.25rem 3rem;
+         align-items: center;
+        justify-content: space-between;
+    }
 
-    .hero { padding: 0 3rem 5rem; }
+    .nav-logo{
+        font-size: 2.1rem;
+    }
 
-    .feature-grid { 
-        grid-template-columns: repeat(3, 1fr); 
+    /* Hero */
+
+    .hero{
+        padding: 0 3rem 5rem;
+    }
+
+    /* Section Features */
+
+    .feature-grid{
+        grid-template-columns: repeat(3, 1fr);
         padding-bottom: 3rem;
     }
 
+    /* Birdnet teaser */
 
-    .birdnet-section { padding: 4rem 3rem; }
-    .birdnet-card { padding: 3rem; max-width: 680px; margin: 0 auto; }
-
-    .footer { padding: 2rem 2rem 2rem; }
-    .nav-logo{
-        font-size: 2.1rem; 
+    .birdnet-section{
+        padding: 4rem 3rem;
     }
 
-    .nav{
-        align-items: center;
-        justify-content: space-between;
+    .birdnet-card{
+        padding: 3rem;
+        max-width: 680px;
+        margin: 0 auto;
+    }
+
+    /* Footer */
+
+    .footer{
+        padding: 2rem 2rem 2rem;
     }
 
     .footer-links{
@@ -797,10 +831,12 @@ footer .logo{
         width: 100%;
     }
 
-    footer {
+    footer{
         display: flex;
         justify-content: space-between;
     }
+
+    /* A propos, mentions légales et politique de confidentialité */
 
     .about, .mentions-legales, .politique-confidentialite{
         background-color: var(--fern);
@@ -818,20 +854,24 @@ footer .logo{
         background-size:cover;
         padding: 7rem;
     }
-
 }
 
-@media (min-width: 1200px) {
-    .hero-img { 
-        background-image: url('/assets/img/ssBois/hiro.webp'); 
+@media (min-width: 1200px){
+
+    /* Hero */
+
+    .hero-img{
+        background-image: url('/assets/img/ssBois/hiro.webp');
         background-size: cover;
-        background-repeat:   no-repeat;
+        background-repeat: no-repeat;
     }
+
+    /* Section Features */
 
     .martin{
         background-image: url('/assets/img/ssBois/king-fisher.webp');
         background-size: cover;
-        background-repeat:   no-repeat;
+        background-repeat: no-repeat;
     }
     
     .martin-section{
