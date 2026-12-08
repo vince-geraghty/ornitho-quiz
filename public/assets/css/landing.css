@@ -531,6 +531,40 @@ a   { text-decoration: none; color: inherit; }
     color:       var(--mist);
 }
 
+@media (min-width:640px){
+
+    /* Section Features */
+
+    .feature-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px){
+
+     /* Section Features */
+
+    .feature-grid{
+        grid-template-columns: repeat(3, 1fr);
+        padding-bottom: 3rem;
+    }
+}
+
+@media (min-width: 1200px){
+    
+     /* Section Features */
+
+    .martin{
+        background-image: url('/assets/img/ssBois/king-fisher.webp');
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    
+    .martin-section{
+        height: 50rem;
+    }
+}
+
 /* BIRDNET TEASER
 ------------------------------------------------ */
 .birdnet-section { padding: 3.5rem 1.25rem; }
@@ -792,12 +826,6 @@ footer .logo{
 
 @media (min-width: 640px) {
 
-    /* Section Features */
-
-    .feature-grid{
-        grid-template-columns: repeat(2, 1fr);
-    }
-
     /* Hero */
 
     .hero-actions{
@@ -833,13 +861,6 @@ footer .logo{
         padding: 0 3rem 5rem;
     }
 
-    /* Section Features */
-
-    .feature-grid{
-        grid-template-columns: repeat(3, 1fr);
-        padding-bottom: 3rem;
-    }
-
     /* A propos, mentions légales et politique de confidentialité */
 
     .about, .mentions-legales, .politique-confidentialite{
@@ -868,17 +889,5 @@ footer .logo{
         background-image: url('/assets/img/ssBois/hiro.webp');
         background-size: cover;
         background-repeat: no-repeat;
-    }
-
-    /* Section Features */
-
-    .martin{
-        background-image: url('/assets/img/ssBois/king-fisher.webp');
-        background-size: cover;
-        background-repeat: no-repeat;
-    }
-    
-    .martin-section{
-        height: 50rem;
     }
 }
