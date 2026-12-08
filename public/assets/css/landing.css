@@ -248,6 +248,21 @@ a   { text-decoration: none; color: inherit; }
     50%       { transform: scaleY(1); }
 }
 
+/* ANIMATIONS D'ENTRÉE
+------------------------------------------------ */
+.fade-up {
+    opacity:   0;
+    transform: translateY(20px);
+    animation: fadeUp 0.7s ease forwards;
+}
+@keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+.delay-1 { animation-delay: 0.10s; }
+.delay-2 { animation-delay: 0.25s; }
+.delay-3 { animation-delay: 0.40s; }
+.delay-4 { animation-delay: 0.55s; }
+
 /* Textes hero */
 .hero-eyebrow {
     position: relative;
@@ -823,18 +838,3 @@ footer .logo{
     70%  { opacity: 0.6; }   /* jusqu'à 70% du temps : toujours visible */
     100% { opacity: 0; }   /* à la fin : invisible */
 }
-
-/* ANIMATIONS D'ENTRÉE
------------------------------------------------- */
-.fade-up {
-    opacity:   0;
-    transform: translateY(20px);
-    animation: fadeUp 0.7s ease forwards;
-}
-@keyframes fadeUp {
-    to { opacity: 1; transform: translateY(0); }
-}
-.delay-1 { animation-delay: 0.10s; }
-.delay-2 { animation-delay: 0.25s; }
-.delay-3 { animation-delay: 0.40s; }
-.delay-4 { animation-delay: 0.55s; }
