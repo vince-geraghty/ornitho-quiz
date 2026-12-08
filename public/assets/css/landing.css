@@ -129,6 +129,30 @@ a   { text-decoration: none; color: inherit; }
     transform: translateY(-7px) rotate(-45deg);
 }
 
+@media (min-width: 1024px){
+    /* Navigation */
+
+    .burger-toggle,.burger-btn{
+        display: none; /* Burger caché sur desktop */
+    }
+
+    .nav-links{
+        display: block;
+        text-align: right;
+        width: 96%;
+    }
+
+    .nav{
+         padding: 1.25rem 3rem;
+         align-items: center;
+        justify-content: space-between;
+    }
+
+    .nav-logo{
+        font-size: 2.1rem;
+    }
+}
+
 
 /* HERO
 ------------------------------------------------ */
@@ -802,28 +826,6 @@ footer .logo{
 }
 
 @media (min-width: 1024px){
-
-    /* Navigation */
-
-    .burger-toggle,.burger-btn{
-        display: none; /* Burger caché sur desktop */
-    }
-
-    .nav-links{
-        display: block;
-        text-align: right;
-        width: 96%;
-    }
-
-    .nav{
-         padding: 1.25rem 3rem;
-         align-items: center;
-        justify-content: space-between;
-    }
-
-    .nav-logo{
-        font-size: 2.1rem;
-    }
 
     /* Hero */
 
