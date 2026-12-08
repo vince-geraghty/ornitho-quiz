@@ -1,6 +1,7 @@
 <?php
 $pageDescription = "Politique de confidentialité du site OrnithoQuiz.";
 $pageTitle = "Politique de confidentialité - OrnithoQuiz";
+$pageCss = 'confidentialite';
 require_once __DIR__ . '/layout/header.php';
 require_once __DIR__ . '/../views/layout/nav.php';
 ?>

@@ -7,6 +7,9 @@ $feuillesParPage = [
     'quiz' => ['quiz'],
     'fiche' => ['fiche'],
     'liste' => ['fiche'],
+    'about' => ['pages-statiques'],
+    'mentions' => ['pages-statiques'],
+    'confidentialite' => ['pages-statiques'],
 ];
 ?>
 
