@@ -3,29 +3,6 @@
     Mobile first
 ================================================ */
 
-/* RESET & BASE
------------------------------------------------- */
-*, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-
-html { font-size: 16px; scroll-behavior: smooth; }
-
-body {
-    background:  var(--forest);
-    color:       var(--cream);
-    font-family: var(--font-body);
-    font-weight: 300;
-    overflow-x:  hidden;
-    -webkit-font-smoothing: antialiased;
-    position: relative;
-}
-
-img { display: block; max-width: 100%; }
-a   { text-decoration: none; color: inherit; }
 
 .icone {
     display: inline-block;
