@@ -15,6 +15,10 @@
     padding: 0.5rem;
 }
 
+.politique-confidentialite a:hover{
+    color: var(--gold);
+}
+
 
 @media (min-width: 1024px){
 
