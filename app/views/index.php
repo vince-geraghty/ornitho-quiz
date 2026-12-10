@@ -1,6 +1,7 @@
 <?php
 $pageDescription = "Quiz ludiques sur les oiseaux pour tester vos connaissances en ornithologie. Découvrez des sons d'oiseaux, des images et des faits fascinants sur nos amis à plumes !";
 $pageTitle = "Accueil - OrnithoQuiz";
+$pageCss = 'accueil';
 require_once __DIR__ . '/layout/header.php'; 
 
 // ================================================

@@ -10,6 +10,7 @@ $feuillesParPage = [
     'about' => ['pages-statiques'],
     'mentions' => ['pages-statiques'],
     'confidentialite' => ['pages-statiques'],
+    'accueil' => ['accueil'],
 ];
 ?>
 
@@ -46,7 +47,6 @@ $feuillesParPage = [
     <link rel="stylesheet" href="/assets/css/charte.css">
     <link rel="stylesheet" href="/assets/css/base.css">
     <link rel="stylesheet" href="/assets/css/composants.css">
-    <link rel="stylesheet" href="/assets/css/landing.css">
     <?php foreach ($feuillesParPage[$pageCss ?? ''] ?? [] as $feuille): ?>
         <link rel="stylesheet" href="/assets/css/<?= htmlspecialchars($feuille) ?>.css">
     <?php endforeach; ?>
