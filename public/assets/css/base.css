@@ -60,11 +60,12 @@ a   { text-decoration: none; color: inherit; }
 }
 
 
-/* Comportement hérité, sous revue : cette règle a été écrite pour le
-   <section> nu de la fiche espèce et s'applique de fait aux douze vues
-   qui utilisent <section>. .birdnet-info, .martin-section et
-   .birdnet-section sont en flex de ce fait, sans décision explicite.
-   Restriction en .fiche-page section à arbitrer. */
+/* Comportement hérité, conservé par décision du 11/12 : cette règle a été
+    écrite pour le <section> nu de la fiche espèce et s'applique de fait aux
+    douze vues qui utilisent <section>. .birdnet-info, .martin-section et
+    .birdnet-section sont en flex de ce fait. La restriction en
+    .fiche-page section leur retirerait display:flex ; écartée faute de
+    reflux constaté, à rouvrir si un problème de mise en page apparaît. */
 @media (min-width: 1024px) {
     section {
         display: flex;

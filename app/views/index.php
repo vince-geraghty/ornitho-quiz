@@ -198,7 +198,7 @@ require_once __DIR__ . '/layout/nav.php';
     </div>
 </section>
 <div class="section-divider"></div>
-<script src="/assets/js/landing.js"></script>
+<script src="/assets/js/accueil.js"></script>
 <?php
 require_once __DIR__ . '/layout/footer.php';
 ?>
