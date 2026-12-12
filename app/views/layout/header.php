@@ -20,10 +20,13 @@ $feuillesParPage = [
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?php $meta = metaPage($pageTitle ?? null, $pageDescription ?? null); ?>
-<title><?= htmlspecialchars($meta['titre']) ?></title>
+    <title><?= htmlspecialchars($meta['titre']) ?></title>
 
-    <meta name="description" content="<?= htmlspecialchars($meta['description']) ?>">
-    <meta name="robots" content="index, follow">
+       <meta name="description" content="<?= htmlspecialchars($meta['description']) ?>">
+    <link rel="canonical" href="<?= htmlspecialchars($meta['url']) ?>">
+    <?php if ($pageRobots ?? null): ?>
+        <meta name="robots" content="<?= htmlspecialchars($pageRobots) ?>">
+    <?php endif; ?>
     <meta name="theme-color" content="#1c612d">
 
     <meta property="og:title" content="<?= htmlspecialchars($meta['titre']) ?>">

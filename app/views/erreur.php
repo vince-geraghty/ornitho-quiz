@@ -2,6 +2,7 @@
 $pageCss = "erreur";
 $pageTitle = $titreErreur;
 $pageDescription = '';
+$pageRobots = 'noindex, follow';
 require_once __DIR__ . '/layout/header.php';
 require_once __DIR__ . '/layout/nav.php';
 ?>
