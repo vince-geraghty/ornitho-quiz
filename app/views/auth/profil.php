@@ -2,6 +2,7 @@
 $pageDescription = "Gérer votre profil utilisateur, modifier vos informations et consulter vos statistiques de quiz.";
 $pageTitle = "Profil - OrnithoQuiz";
 $pageCss = "login";
+$pageRobots = 'noindex, follow';
 require_once __DIR__ . '/../layout/header.php';
 require_once __DIR__ . '/../layout/nav.php';
 
