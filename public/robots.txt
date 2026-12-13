@@ -3,3 +3,5 @@ Disallow:
 
 User-agent: facebookexternalhit
 Allow: /
+
+Sitemap: https://ornitho-quiz.fr/sitemap.xml

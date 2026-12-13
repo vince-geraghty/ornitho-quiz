@@ -50,10 +50,13 @@ require_once __DIR__ . '/../app/controllers/QuizController.php';
 require_once __DIR__ . '/../app/controllers/BirdnetController.php';
 require_once __DIR__ . '/../app/controllers/UserController.php';
 require_once __DIR__ . '/../app/controllers/PasswordResetController.php';
+require_once __DIR__ . '/../app/controllers/SitemapController.php';
 
 // require_once __DIR__ . '/../app/controllers/ThematiqueController.php';
 
 $router = new Router();
+
+$router->add('GET', '/sitemap.xml', 'SitemapController', 'index');
 
 $router->add('GET', '/','HomeController',  'index');
 

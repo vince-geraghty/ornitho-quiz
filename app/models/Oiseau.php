@@ -57,6 +57,13 @@ class Oiseau {
         $stmt->execute([$id]);
         return $stmt->fetch();
     }
+    
+    /** @return int[] */
+    public function getIds(): array{
+        $stmt = $this->db->prepare("SELECT id FROM oiseaux");
+        $stmt->execute();
+        return $stmt->fetchAll(PDO::FETCH_COLUMN);
+    }
 
     public function countAll(): int{
         $stmt = $this->db->query("SELECT COUNT(*) FROM oiseaux");
