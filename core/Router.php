@@ -20,7 +20,7 @@ class Router {
         foreach ($this->routes as $route) {
             $pattern = preg_replace('/:([a-z]+)/', '([^/]+)', $route['url']);
             if (
-                $route['method'] === $httpMethod &&
+                ($route['method'] === $httpMethod || ($httpMethod ==='HEAD' && $route['method'] === 'GET')) &&
                 preg_match('#^' . $pattern . '$#', $url, $matches)
             ) {
                 array_shift($matches);
