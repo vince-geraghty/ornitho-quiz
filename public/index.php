@@ -45,7 +45,6 @@ require_once __DIR__ . '/../core/Router.php';
 require_once __DIR__ . '/../core/Auth.php';
 require_once __DIR__ . '/../app/controllers/HomeController.php';
 require_once __DIR__ . '/../app/controllers/OiseauController.php';
-require_once __DIR__ . '/../app/controllers/SonController.php';
 require_once __DIR__ . '/../app/controllers/QuizController.php';
 require_once __DIR__ . '/../app/controllers/BirdnetController.php';
 require_once __DIR__ . '/../app/controllers/UserController.php';
@@ -61,8 +60,6 @@ $router->add('GET', '/sitemap.xml', 'SitemapController', 'index');
 $router->add('GET', '/','HomeController',  'index');
 
 $router->add('GET', '/oiseaux', 'OiseauController','index');
-
-$router->add('GET', '/sons', 'SonController','getBySon');
 
 $router->add('GET', '/oiseau/:id', 'OiseauController', 'show');
 
