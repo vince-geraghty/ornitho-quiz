@@ -26,6 +26,7 @@ function iucnCouleur(string $statut): string {
 
 
 function metaPage(?string $titre = null, ?string $description = null): array{
+     // Règle copiée dans SitemapController::index() : <loc> doit rester identique au canonical.
     $chemin = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
     $base   = rtrim(getenv('APP_URL') ?: 'https://ornitho-quiz.fr', '/');
 
