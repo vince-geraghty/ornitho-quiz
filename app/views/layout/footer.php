@@ -13,3 +13,4 @@
     <script src="/assets/js/vendor/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+<!-- fin-de-page -->
