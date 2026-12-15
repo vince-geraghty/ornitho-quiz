@@ -4,9 +4,13 @@ require_once __DIR__ . '/../app/helpers/helpers.php';
 require_once __DIR__ . '/../core/Exceptions.php';
 
 set_exception_handler(function (Throwable $e): void {
-    // Log avant les branches : aucune branche ne peut l'oublier.
+    // Log avant les branches : toute nouvelle branche est loguée sans qu'on y pense.
+    // Sauf les 404 : une adresse inconnue n'est pas une panne, et les requêtes
+    // des robots noieraient les vraies erreurs.
     // Le détail reste ici — un message de PDOException contient le DSN.
-    error_log(get_class($e) . ': ' . $e->getMessage() . ' — ' . $e->getFile() . ':' . $e->getLine()); 
+    if(!($e instanceof NotFoundException)){
+        error_log(get_class($e) . ': ' . $e->getMessage() . ' — ' . $e->getFile() . ':' . $e->getLine()); 
+    }
     // choix du statut selon le type
     if( $e instanceof NotFoundException){
         http_response_code(404);
