@@ -1,5 +1,5 @@
 <?php
-$pageDescription = "À propos d'OrnithoQuiz.";
+$pageDescription = "Un site pour apprendre à reconnaître les oiseaux à l'oreille, suivre ses progrès et mieux comprendre les menaces qui pèsent sur la biodiversité.";
 $pageTitle = "À propos - OrnithoQuiz";
 $pageCss = 'about';
 require_once __DIR__ . '/layout/header.php';
