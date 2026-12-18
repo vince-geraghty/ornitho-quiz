@@ -1,6 +1,6 @@
 <?php
 $pageDescription = "Trouvez le quiz qui vous convient pour tester vos connaissances sur les oiseaux et leurs chants. Choisissez parmi différents types de jeux.";
-$pageTitle = "Quiz - OrnithoQuiz";
+$pageTitle = "Quiz de sons d'oiseaux - OrnithoQuiz";
 $pageCss = 'quiz';
 require_once __DIR__ . '/../layout/header.php';
 ?>
@@ -8,7 +8,7 @@ require_once __DIR__ . '/../layout/header.php';
     <a href="/" class="fiche-back-quiz"> ← Retour à l'accueil</a><br>
     <section class="display-cards">
         <div class="header-display">
-            <h1 class="titre-quiz">Bienvenue dans <span>OrnithoQuizz</span> !</h1>
+            <h1 class="titre-quiz">Bienvenue dans <span>OrnithoQuiz</span> !</h1>
             <p class="texte-jeu">Testez vos connaissances sur les oiseaux et leurs chants.</p><br>
             <p>Activer le son pour entendre les sons des oiseaux.</p>
         </div>
