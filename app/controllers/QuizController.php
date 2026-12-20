@@ -64,6 +64,7 @@ class QuizController {
             $_SESSION['derniere'] = $derniere;
             $_SESSION['oiseau_cible_id'] = $_POST['oiseau_cible_id'] ?? null;
 
+            $_SESSION['resultat_pret'] = true;
             header('Location: /quiz/resultat');
             exit;
         } else {
@@ -132,6 +133,7 @@ class QuizController {
             $_SESSION['jeu'] = 'jeu2';
             $_SESSION['derniere'] = $derniere;
 
+            $_SESSION['resultat_pret'] = true;
             header('Location: /quiz/resultat');
             exit;
 
@@ -176,6 +178,7 @@ class QuizController {
         $_SESSION['jeu'] = 'jeu3';
         $_SESSION['derniere'] = $derniere;
 
+        $_SESSION['resultat_pret'] = true;
         header('Location: /quiz/resultat');
         exit;
     }
@@ -218,11 +221,18 @@ class QuizController {
         $_SESSION['jeu'] = 'jeu4';
         $_SESSION['derniere'] = $derniere;
 
+        $_SESSION['resultat_pret'] = true;
         header('Location: /quiz/resultat');
         exit;
     }
 
     public function resultat(){
+        if(!isset($_SESSION['resultat_pret'])) {
+            header('Location: /quiz');
+            exit;
+        }
+        unset($_SESSION['resultat_pret']);
+
         $resultat = $_SESSION['resultat'] ?? null;
         $oiseauId = $_SESSION['oiseau_id'] ?? null;
         $sonId = $_SESSION['son_id'] ?? null;
