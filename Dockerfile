@@ -9,12 +9,6 @@ FROM php:8.3.23-apache
 # pdo + pdo_mysql = acces a MySQL via PDO.
 RUN docker-php-ext-install pdo pdo_mysql
 
-# mongodb n'est pas livree avec l'image : elle vient de PECL.
-# pecl install compile seulement, d'ou le docker-php-ext-enable
-# qui ecrit le fichier .ini d'activation.
-# C'est l'etape la plus lente du build (~90 s sans cache).
-RUN pecl install mongodb && docker-php-ext-enable mongodb
-
 # Tout fichier .ini depose dans conf.d/ est lu au demarrage de PHP.
 # Celui-ci porte la configuration de journalisation des erreurs.
 COPY php-error-logging.ini /usr/local/etc/php/conf.d/
