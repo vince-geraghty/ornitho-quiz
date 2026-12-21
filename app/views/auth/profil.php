@@ -36,7 +36,7 @@ require_once __DIR__ . '/../layout/nav.php';
         <?php else: ?>
             <div class="stats-container mt-5">
                 <h2 class="text-center">Stats quizs</h2>
-                <p class="text-center">Aucune statistique pour l'instant. Jouez un quiz pour voir vos résultats !</p>
+                <p class="text-center">Les statistiques sont en cours de refonte et reviendront bientôt.</p>
             </div>
         <?php endif; ?>
         <div class="conteneur-graphique mt-3">

@@ -1,6 +1,5 @@
 {
     "require": {
-        "phpmailer/phpmailer": "^7.1",
-        "mongodb/mongodb": "^2.1"
+        "phpmailer/phpmailer": "^7.1"
     }
 }
