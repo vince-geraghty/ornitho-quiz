@@ -8,8 +8,7 @@ set -euo pipefail
 #   ./scripts/deploy.sh --delete     essai, en signalant les fichiers excedentaires du serveur
 #   ./scripts/deploy.sh --go --delete  transfert reel + suppression des excedentaires
 
-HOTE=vince63@ssh-vince63.alwaysdata.net
-DEST="$HOTE:/home/vince63/www/"
+DEST="vince63@ssh-vince63.alwaysdata.net:/home/vince63/www/"
 SRC="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/"
 
 MODE=(--dry-run)
@@ -67,13 +66,3 @@ rsync -rlzvi "${MODE[@]}" "${DELETE[@]}" \
   --exclude='/.dockerignore' \
   --exclude='/vendor/' \
   "$SRC" "$DEST"
-
-# vendor/ n'est pas transféré (artefact de construction) : le serveur le
-# reconstruit lui-même depuis composer.lock.
-# - Après rsync : composer install doit lire le composer.lock qui vient d'arriver.
-# - Seulement avec --go : l'essai à blanc doit rester en lecture seule.
-# - À chaque --go : si vendor/ correspond déjà au verrou, Composer ne fait rien.
-#   La détection d'un changement lui est laissée plutôt que réécrite ici.
-if [ ${#MODE[@]} -eq 0 ]; then
-  ssh "$HOTE" 'cd ~/www && composer install --no-dev --optimize-autoloader'
-fi
