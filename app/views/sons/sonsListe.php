@@ -47,7 +47,8 @@ require_once __DIR__ . '/../layout/header.php';
                         :style="'transform: translateX(-' + (actif * 100) + '%)'">
                         <?php foreach($images as $img): ?>
                             <div class="carousel-slide">
-                                <img src="<?= htmlspecialchars($img['url']) ?>"
+                                <img crossorigin="anonymous"
+                                    src="<?= htmlspecialchars($img['url']) ?>"
                                     alt="<?= htmlspecialchars($oiseau['nom_commun']) ?>"
                                     loading="lazy"
                                     @click="lightbox = true"
@@ -86,7 +87,7 @@ require_once __DIR__ . '/../layout/header.php';
                         <?php if(count($images) > 1): ?>
                             <button class="lightbox-nav prev" @click="prev()" aria-label="Précédent">&#8592;</button>
                         <?php endif; ?>
-                        <img class="lightbox-img" :src="images[actif]" alt="<?= htmlspecialchars($oiseau['nom_commun']) ?>">
+                        <img class="lightbox-img" crossorigin="anonymous" :src="images[actif]" alt="<?= htmlspecialchars($oiseau['nom_commun']) ?>">
                         <?php if(count($images) > 1): ?>
                             <button class="lightbox-nav next" @click="next()" aria-label="Suivant">&#8594;</button>
                             <div class="lightbox-counter" x-text="(actif + 1) + ' / ' + total"></div>
@@ -97,13 +98,14 @@ require_once __DIR__ . '/../layout/header.php';
             <?php elseif($photoUrl): ?>
                 <div x-data="{ lightbox: false }" @keydown.escape.window="lightbox = false">
                     <img class="fiche-photo"
+                        crossorigin="anonymous"
                         src="<?= htmlspecialchars($photoUrl) ?>"
                         alt="<?= htmlspecialchars($oiseau['nom_commun']) ?>"
                         @click="lightbox = true"
                         style="cursor: zoom-in;">
                     <div class="lightbox" x-show="lightbox" @click.self="lightbox = false">
                         <button class="lightbox-close" @click="lightbox = false" aria-label="Fermer">&#10005;</button>
-                        <img class="lightbox-img" src="<?= htmlspecialchars($photoUrl) ?>" alt="<?= htmlspecialchars($oiseau['nom_commun']) ?>">
+                        <img class="lightbox-img" crossorigin="anonymous" src="<?= htmlspecialchars($photoUrl) ?>" alt="<?= htmlspecialchars($oiseau['nom_commun']) ?>">
                     </div>
                 </div>
             <?php endif; ?>
