@@ -9,7 +9,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
 <main class="main-confidentialite">
     <section class="politique-confidentialite d-flex flex-column mb-5">
         <h1 class="text-center">Politique de confidentialité</h1>
-        <p><em>Dernière mise à jour : 27/11/2026</em></p>
+        <p><em>Dernière mise à jour : 24/12/2026</em></p>
 
         <p>
             Cette politique explique quelles données personnelles OrnithoQuizz collecte,
@@ -52,13 +52,19 @@ require_once __DIR__ . '/../views/layout/nav.php';
                 <tr>
                     <td>Cookie de session (PHPSESSID)</td>
                     <td>Navigateur</td>
-                    <td>Maintenir votre connexion pendant la navigation (cookie strictement nécessaire, pas de consentement requis)</td>
+                    <td>Maintenir votre connexion et votre progression dans les quiz pendant la navigation (cookie strictement nécessaire, pas de consentement requis)</td>
+                </tr>
+                <tr>
+                    <td>Journaux techniques (adresse IP, date et heure, page demandée)</td>
+                    <td>Serveurs d'Alwaysdata</td>
+                    <td>Diagnostic des pannes</td>
                 </tr>
             </tbody>
         </table>
         <p>
-            Un visiteur non connecté peut utiliser les quiz sans qu'aucune de ces données ne
-            soit créée ou conservée.
+            Un visiteur non connecté peut utiliser les quiz sans fournir d'email ni de pseudo,
+            et sans qu'aucune statistique ne soit enregistrée. Parmi les données de ce tableau, seuls le cookie de session et les journaux
+            techniques (conservés 90 jours) le concernent.
         </p>
 
         <h3>Fonctionnalité d'identification par le son (BirdNET)</h3>
@@ -85,6 +91,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
         <ul>
             <li><strong>Consentement</strong> : donné explicitement lors de l'inscription (case à cocher RGPD).</li>
             <li><strong>Exécution du contrat</strong> : la fourniture du service (compte, statistiques) nécessite le traitement de l'email, du pseudo et du mot de passe.</li>
+            <li><strong>Intérêt légitime</strong> : les journaux techniques permettent de diagnostiquer les pannes et d'assurer le bon fonctionnement du site.</li>
         </ul>
 
         <h2>4. Destinataires et sous-traitants</h2>
@@ -134,11 +141,21 @@ require_once __DIR__ . '/../views/layout/nav.php';
             ses propres fins.
         </p>
 
+        <p>
+        Les photos des fiches oiseaux sont chargées directement depuis les serveurs de
+        Wikimedia par votre navigateur. Cette connexion transmet nécessairement votre
+        adresse IP à la Wikimedia Foundation (États-Unis), qui n'agit pas pour le compte
+        de l'éditeur du site et traite cette donnée selon sa propre
+        <strong><a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener noreferrer">politique de confidentialité (Wikimedia) <span aria-hidden="true">&#x1F517;&#xFE0E;</span></a></strong>.
+    </p>
+
         <h2>5. Durée de conservation</h2>
         <p>
-            Vos données sont conservées tant que votre compte existe. La suppression de
-            votre compte entraîne la suppression immédiate et définitive de vos données
-            (statistiques MongoDB supprimées avant les données du compte MySQL).
+            Les données de votre compte sont conservées tant que celui-ci existe. La suppression de
+            votre compte entraîne la suppression immédiate et définitive de ces données.
+        </p>
+        <p>
+            Les journaux techniques sont conservés 90 jours, que vous ayez un compte ou non.
         </p>
 
         <h2>6. Vos droits</h2>
@@ -162,7 +179,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
         </ul>
         <p>
             Vous disposez également du droit d'introduire une réclamation auprès de la CNIL
-            (<strong><a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr</a></strong>)
+            (<strong><a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr <span aria-hidden="true">&#x1F517;&#xFE0E;</span></a></strong>)
             si vous estimez que vos droits ne sont pas respectés.
         </p>
 
@@ -176,7 +193,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
         <h2>8. Cookies</h2>
         <p>
             OrnithoQuizz utilise uniquement un cookie de session (PHPSESSID),
-            strictement nécessaire au fonctionnement du site (maintien de la connexion).
+            strictement nécessaire au fonctionnement du site (maintien de la connexion et de la progression dans les quiz).
             Aucun cookie publicitaire ou de traçage tiers n'est déposé.
         </p>
 
