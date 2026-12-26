@@ -28,7 +28,7 @@ class PasswordResetController{
         $findEmail = $this->users->findByEmail($email);
         
         if($findEmail){
-            $subject = "Réinitialisation de mot de passe .";
+            $subject = "Réinitialisation de mot de passe OrnithoQuiz.";
             $token = bin2hex(random_bytes(32));
             $lien = getenv('APP_URL') .'/reset-password?token='. $token;
             $bouton = '
@@ -38,7 +38,7 @@ class PasswordResetController{
                         <td align="center" style="background-color: #d4af37; border-radius: 6px;">
                         <a href="' . $lien . '" target="_blank"
                             style="display: inline-block; padding: 14px 28px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; color: #1a2238;text-decoration: none;">
-                            Changer Mot de passe
+                            Changer mon mot de passe
                         </a>
                         </td>
                     </tr>
@@ -46,25 +46,28 @@ class PasswordResetController{
             </div>';
 
             $imageHaut = '<img src="https://ornitho-quiz.fr/assets/img/email-haut.jpg" 
-                    alt="Vite &amp; Gourmand" 
+                    alt="OrnithoQuiz" 
                     width="600" 
                     style="display: block; width: 100%; max-width: 600px; height: auto; border: 0;">';
 
             $imageBas = '<img src="https://ornitho-quiz.fr/assets/img/email-bas.jpg" 
-                    alt="Vite &amp; Gourmand" 
+                    alt="OrnithoQuiz" 
                     width="600" 
                     style="display: block; width: 100%; max-width: 600px; height: auto; border: 0;">';
-            $conclusion = '<p>Cliquez sur ce lien : </p> ';
+            $conclusion = "<p>Bonjour,</p>
+                            <p>Vous avez demandé à changer votre mot de passe. Cliquez sur le bouton ci-dessous pour en choisir un nouveau. Ce lien est valable une heure.</p>
+
+                            <p>Si vous n'êtes pas à l'origine de cette demande, ignorez cet email : votre mot de passe reste inchangé.</p> ";
             $body =$imageHaut . $conclusion . $bouton   . $imageBas;
             $expires = date('Y-m-d H:i:s', time() + 3600);
             $this->users->saveResetToken($email, $token, $expires);
             $this->mailService->sendEmail($email,$subject,$body);
 
-            $successMessage = "Lien lien de réinitialisation a été envoyé ! Verifiez votre boîte de reception .";
+            $successMessage = "Un email de réinitialisation vous a été envoyé. S'il n'apparaît pas dans votre boîte de réception, regardez dans vos spams.";
             header('location: /login?success='  . urlencode($successMessage));
             exit();
         }else{
-            $error = "Email n'existe pas en base de données !";
+            $error = "Email n'existe pas en base de données!";
             header('Location: /forgot-password?error=' . urlencode($error));
             exit();
         }
@@ -111,20 +114,22 @@ class PasswordResetController{
             $this->users->updatePassword($id , $hashedPassword);
             $this->users->clearResetToken($id);
             $email = $user['email'];
-            $subject = "Mot de passe réinitialsé !";
+            $subject = "Votre mot de passe OrnithoQuiz a été modifié";
             $imageHaut = '<img src="https://ornitho-quiz.fr/assets/img/email-haut.jpg" 
-                    alt="Vite &amp; Gourmand" 
+                    alt="OrnithoQuiz" 
                     width="600" 
                     style="display: block; width: 100%; max-width: 600px; height: auto; border: 0;">';
 
             $imageBas = '<img src="https://ornitho-quiz.fr/assets/img/email-bas.jpg" 
-                    alt="Vite &amp; Gourmand" 
+                    alt="OrnithoQuiz" 
                     width="600" 
                     style="display: block; width: 100%; max-width: 600px; height: auto; border: 0;">';
-            $conclusion = "Vous avez réinitialsé votre mot de passe avec succès ! ";
+            $conclusion = "<p>Bonjour,</p>
+                            <p>Votre mot de passe a bien été modifié. Vous pouvez maintenant vous connecter avec le nouveau.</p>
+                            <p>Si vous n'êtes pas à l'origine de ce changement, répondez à cet email.</p>";
             $body =$imageHaut . $conclusion  . $imageBas;
             $this->mailService->sendEmail($email,$subject,$body);
-            $succesMessage = "Vous avez réinitialsé votre mot de passe avec succès !";
+            $succesMessage = "Votre mot de passe a été modifié avec succès.";
             header('location: /login?success=' . urlencode($succesMessage));
             exit();
         }
