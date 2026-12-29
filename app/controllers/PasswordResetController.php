@@ -83,13 +83,13 @@ class PasswordResetController{
         $token = $_POST['token'];
         $user = $this->users->findByResetToken($token);
         if(!$user){
-            $error = "Cet utilisateur n'existe pas ! Merci de créer un compte valide ! ";
-            header('location: /reset-password?error=' . urlencode($error));
+            $error = "Ce lien n'est plus valide: il a déjà servi ou a été remplacé par un plus récent. Demandez-en un nouveau ci-dessous.";
+            header('location: /forgot-password?error=' . urlencode($error));
             exit();
         }
         if($user['reset_token_expires_at'] < date('Y-m-d H:i:s', time())){
-            $error = "Votre token a expiré !";
-            header('location: /reset-password?error=' . urlencode($error));
+            $error = "Ce lien a expiré: il n'est valable qu'une heure. Demandez-en un nouveau ci-dessous.";
+            header('location: /forgot-password?error=' . urlencode($error));
             exit();
         }else{
             if($_POST['password'] !== $_POST['password_confirm']){
