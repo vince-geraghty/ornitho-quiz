@@ -94,7 +94,7 @@ class PasswordResetController{
         }else{
             if($_POST['password'] !== $_POST['password_confirm']){
                 $error = "Les deux mots de passe ne correspondent pas !";
-                header('Location: /reset-password?error=' . urlencode($error));
+                header('Location: /reset-password?error=' . urlencode($error) . '&token=' . urlencode($token));
                 exit();
             }
             if (!preg_match('/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^a-zA-Z\d]).{12,}$/', $_POST['password'])) {
@@ -105,7 +105,7 @@ class PasswordResetController{
                 // .{12,} → 12 caractères minimum
                 // ^ et $ → du début à la fin de la chaîne
                 $error = "Le mot de passe doit contenir au moins 12 caractères, une majuscule, une minuscule, un chiffre et un caractère spécial.";
-                header('Location: /reset-password?error=' . urlencode($error));
+                header('Location: /reset-password?error=' . urlencode($error) . '&token=' . urlencode($token));
                 exit();
             }
 
