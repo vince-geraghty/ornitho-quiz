@@ -9,7 +9,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
 <main class="main-confidentialite">
     <section class="politique-confidentialite d-flex flex-column mb-5">
         <h1 class="text-center">Politique de confidentialité</h1>
-        <p><em>Dernière mise à jour : 24/12/2026</em></p>
+        <p><em>Dernière mise à jour : 29/12/2026</em></p>
 
         <p>
             Cette politique explique quelles données personnelles OrnithoQuizz collecte,
@@ -21,7 +21,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
         <h2>1. Responsable du traitement</h2>
         <ul>
             <li><strong>Nom, prénom :</strong> Vincent Geraghty</li>
-            <li><strong>Contact :</strong> ornitho-quiz@outlook.fr</li>
+            <li><strong>Contact :</strong> contact@ornitho-quiz.fr</li>
         </ul>
 
         <h2>2. Données collectées et finalités</h2>
@@ -174,7 +174,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
             </li>
             <li>
                 <strong>Droit d'opposition et de portabilité</strong> — exerçable en nous
-                contactant à ornitho-quiz@outlook.fr.
+                contactant à contact@ornitho-quiz.fr.
             </li>
         </ul>
         <p>
