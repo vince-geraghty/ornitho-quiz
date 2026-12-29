@@ -4,12 +4,7 @@ require_once __DIR__ . '/../layout/header.php';
 require_once __DIR__ . '/../layout/nav.php';
 ?>
 <main >
-    <?php if ($_GET['error'] ?? null): ?>
-        <p class="error-message-php text-center mt-1"><?= htmlspecialchars($_GET['error']) ?></p>
-    <?php endif ?>
-    <?php if ($_GET['success'] ?? null): ?>
-        <p class="success-message-php text-center mt-1"><?= htmlspecialchars($_GET['success']) ?></p>
-    <?php endif ?>
+    
     <div class="d-flex justify-content-center form-container">
         <div class="d-flex flex-column justify-content-center form-contact mt-5">
             <h2 class="text-center mt-3">Réinitialisez votre mot de passe </h2>

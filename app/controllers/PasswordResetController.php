@@ -67,7 +67,7 @@ class PasswordResetController{
             header('location: /login?success='  . urlencode($successMessage));
             exit();
         }else{
-            $error = "Email n'existe pas en base de données!";
+            $error = "Nous n'avons trouvé aucun compte avec cette adresse email. Vérifiez qu'elle est bien écrite, ou essayez une autre adresse. Si vous n'avez pas encore de compte, vous pouvez en créer un.";
             header('Location: /forgot-password?error=' . urlencode($error));
             exit();
         }
