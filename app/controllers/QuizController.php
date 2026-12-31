@@ -87,10 +87,11 @@ class QuizController {
         $score = $_SESSION['score'] ?? 0;
         $nbQuestions = $_SESSION['nb_questions'] ?? 0;
         $jeu = $_SESSION['jeu'] ?? null;
+        $region = $_SESSION['region'] ?? '';
 
         if (isset($_SESSION['utilisateur_id']) && $jeu !== null) {
             $statModel = new StatModel();
-            $statModel->enregistrerQuiz($_SESSION['utilisateur_id'], $jeu, $score, $nbQuestions);
+            $statModel->enregistrerQuiz($_SESSION['utilisateur_id'], $jeu, $region, $score, $nbQuestions);
 
             unset(
                 $_SESSION['score'],
