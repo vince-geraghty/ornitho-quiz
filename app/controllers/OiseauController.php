@@ -31,7 +31,9 @@ class OiseauController {
         $apiUrl = "https://fr.wikipedia.org/api/rest_v1/page/summary/" . urlencode($nomWiki);
         $ch = curl_init();
         curl_setopt($ch, CURLOPT_URL, $apiUrl);
-        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);// renvoie la réponse au lieu de l'afficher
+        curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 2);    // 2 s max pour établir la connexion
+        curl_setopt($ch, CURLOPT_TIMEOUT, 4);           // 4 s max pour TOUTE la requête
         curl_setopt($ch, CURLOPT_USERAGENT, 'OrnithoQuizz/1.0');
         $json = curl_exec($ch);
         $data = json_decode($json, true);

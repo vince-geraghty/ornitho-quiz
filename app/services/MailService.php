@@ -5,7 +5,7 @@
  * Permet de changer de provider SMTP en modifiant uniquement les variables d'environnement
  *
  * Variables d'environnement requises dans .env et docker-compose.yml :
- *   MAILTRAP_HOST, MAILTRAP_PORT, MAILTRAP_USERNAME, MAILTRAP_PASSWORD
+ *    MAIL_HOST, MAIL_PORT, MAIL_USER, MAIL_PASS, MAIL_FROM, MAIL_FROM_NAME
  *
  * En développement : Mailtrap Sandbox intercepte les emails sans les envoyer vraiment
  * En production : remplacer les credentials par ceux du provider choisi (Brevo, Mailgun etc.)

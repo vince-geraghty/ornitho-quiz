@@ -14,6 +14,11 @@ class Router {
 
     public function dispatch($url) {
         $httpMethod = $_SERVER['REQUEST_METHOD'];
+        // parse_url() prend « //feed/ » pour un nom de domaine : l'accueil serait servi en 200.
+        if(str_starts_with($url, '//')){
+            throw new NotFoundException('Page inconnue : ' . $url);
+        }
+
         $url = parse_url($url, PHP_URL_PATH);
         $url = rtrim($url, '/') ?: '/';
 

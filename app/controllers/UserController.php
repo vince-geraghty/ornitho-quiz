@@ -190,7 +190,7 @@ class UserController{
 
         $this->users->createUser($data);
 
-        $titre = "Votre compte a été créé ! .";
+        $titre = "Votre compte OrnithoQuiz a été créé.";
 
         $lien = getenv('APP_URL') . '/login';
             $bouton = '
@@ -208,22 +208,23 @@ class UserController{
                 </div>';
 
         $imageHaut = '<img src="https://ornitho-quiz.fr/assets/img/email-haut.jpg" 
-            alt="OrnithooQuiz" 
+            alt="OrnithoQuiz" 
             width="600" 
             style="display: block; width: 100%; max-width: 600px; height: auto; border: 0;">';
         $imageBas = '<img src="https://ornitho-quiz.fr/assets/img/email-bas.jpg" 
-            alt="Ornithoquiz" 
+            alt="OrnithoQuiz" 
             width="600" 
             style="display: block; width: 100%; max-width: 600px; height: auto; border: 0;">';
 
-        $conclusion ="<p>Bonjour . Votre compte  a été créé . </p> 
-        <p>Merci pour votre confiance . Vous pouvez vous connecter via ce lien et jouer à un quiz, identifier un oiseau et parcourir la bibliothèque des oiseaux .  </p>
-        <p>OrnithoQuiz vous souhaite une bonne journée. </p> ";
+        $conclusion ="<p>Bonjour " .  htmlspecialchars($data['pseudo']) . ". Votre compte  a été créé. </p> 
+        <p>Merci pour votre confiance. Vous pouvez maintenant vous connecter avec le bouton ci-dessous et jouer aux quiz, identifier un oiseau et parcourir la bibliothèque des oiseaux.  </p>
+        <p>Bonne journée,</p>
+        <p>OrnithoQuiz  </p> ";
         
         $message = $imageHaut . $conclusion . $bouton. $imageBas;
         $this->mailService->sendEmail($email, $titre, $message);
 
-        $successMessage = "Votre compte a été créé avec succès.";
+        $successMessage = "Votre compte a été créé avec succès. Un email de confirmation vous a été envoyé. S'il n'apparaît pas dans votre boîte de réception, regardez dans vos spams et ajoutez contact@ornitho-quiz.fr à vos contacts pour recevoir nos prochains emails.";
         header('Location: /login?success=' . urlencode($successMessage));
         exit();
     }

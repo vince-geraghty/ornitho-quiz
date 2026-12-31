@@ -9,7 +9,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
 <main class="main-mentions">
     <section class="mentions-legales d-flex flex-column mb-5">
     <h1 class="text-center">Mentions légales</h1>
-    <p><em>Dernière mise à jour : 02/09/2026</em></p>
+    <p><em>Dernière mise à jour : 29/12/2026</em></p>
 
     <h2>1. Éditeur du site</h2>
     <p>
@@ -18,7 +18,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
     <ul>
         <li><strong>Nom, prénom :</strong> Vincent Geraghty</li>
         <li><strong>Domicile :</strong> 6 impasse des Colombes, 85540 Moutiers-les-Mauxfaits</li>
-        <li><strong>Email de contact :</strong> ornitho-quiz@outlook.fr</li>
+        <li><strong>Email de contact :</strong> contact@ornitho-quiz.fr</li>
     </ul>
     <p>
         Conformément à l'article 6-III de la loi n° 2004-575 du 21 juin 2004 pour la
@@ -70,7 +70,7 @@ require_once __DIR__ . '/../views/layout/nav.php';
     <p>
         Conformément au RGPD et à la loi Informatique et Libertés, vous disposez d'un
         droit d'accès, de rectification et de suppression de vos données, exerçable en
-        écrivant à ornitho-quiz@outlook.fr.
+        écrivant à contact@ornitho-quiz.fr.
     </p>
 
     <h2>5. Cookies</h2>

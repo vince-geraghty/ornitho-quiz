@@ -7,7 +7,7 @@
 
 .about, .mentions-legales, .politique-confidentialite{
     margin-top: 3rem;
-    padding: 2rem;
+    padding: 1rem;
 }
 
 .politique-confidentialite table, .politique-confidentialite table tr, .politique-confidentialite table td , .politique-confidentialite table th{
